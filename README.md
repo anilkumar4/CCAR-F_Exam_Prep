@@ -1,8 +1,10 @@
 # Claude Certified Architect - Foundations (CCAR-F) Prep
 
-Welcome to the ultimate open-source preparation workspace for the **Claude Certified Architect – Foundations (CCAR-F)** certification. 
+> Unofficial community study resource — not affiliated with or endorsed by Anthropic.
 
-This repository contains everything you need to master Agentic Architecture, the Model Context Protocol (MCP), and Claude Agent orchestration.
+An open-source preparation workspace for the **Claude Certified Architect – Foundations (CCAR-F)** certification, covering Agentic Architecture, the Model Context Protocol (MCP), and Claude Agent orchestration.
+
+**Live portal:** [anilkumar4.github.io/CCAR-F_Exam_Prep/utilities](https://anilkumar4.github.io/CCAR-F_Exam_Prep/utilities/)
 
 ## 📂 Repository Structure
 
@@ -19,8 +21,8 @@ The workspace is divided into three main components:
 2. **`CCAR-F_Sandbox/` (The Code Playground)**
    A collection of Python scripts, `CLAUDE.md` examples, and MCP configurations. Use this to physically practice building agentic loops, subagent delegates, and structured error handlers in your IDE.
 
-3. **`Claude_Certified_Architect_Guide/` (The Official Docs)**
-   The source-of-truth markdown blueprint detailing the exam logistics, policies, and scoring.
+3. **`Claude_Certified_Architect_Guide/` (The Study Guide)**
+   Markdown reference notes detailing the exam logistics, policies, and scoring.
 
 ---
 
@@ -30,11 +32,11 @@ You do not need to install Node, React, or any complex build tools to run the ex
 
 1. Clone the repository to your local machine:
    ```bash
-   git clone https://github.com/yourusername/Claude-Code-Architect.git
+   git clone https://github.com/anilkumar4/CCAR-F_Exam_Prep.git
    ```
 2. Navigate to the Exam Prep folder:
    ```bash
-   cd Claude-Code-Architect/utilities
+   cd CCAR-F_Exam_Prep/utilities
    ```
 3. Open `index.html` in any modern web browser (Chrome, Edge, Firefox, Safari).
 
@@ -53,7 +55,7 @@ Want to host this web portal on the internet so you can study from your phone or
 5. Under **Branch**, select `main` (or `master`), and change the folder to `/ (root)`.
 6. Click **Save**.
 
-Within a few minutes, GitHub will provide you with a live URL (e.g., `https://yourusername.github.io/Claude-Code-Architect/CCAR-F_Exam_Prep/`) where your personal exam portal is hosted!
+Within a few minutes, GitHub will provide you with a live URL (e.g., `https://<your-github-username>.github.io/CCAR-F_Exam_Prep/utilities/`) where your personal exam portal is hosted!
 
 ## 📜 License
 
